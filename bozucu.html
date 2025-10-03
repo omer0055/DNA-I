@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sinir Bozucu Sayfa</title>
+  <style>
+    body {
+      background: url('https://www.transparenttextures.com/patterns/zig-zag.png');
+      animation: bgMove 0.2s linear infinite;
+      font-family: Comic Sans MS, cursive;
+      color: lime;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0 0; }
+      100% { background-position: 100px 100px; }
+    }
+
+    h1 {
+      font-size: 50px;
+      animation: spinText 1s linear infinite, bounce 0.3s ease-in-out infinite;
+      color: magenta;
+      text-shadow: 2px 2px yellow;
+    }
+
+    @keyframes spinText {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    a {
+      font-size: 30px;
+      color: red;
+      text-decoration: blink;
+      background-color: cyan;
+      padding: 10px;
+      display: inline-block;
+      animation: blink 0.5s infinite;
+    }
+
+    @keyframes blink {
+      0% { opacity: 1; }
+      50% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+
+    marquee {
+      font-size: 40px;
+      color: black;
+      background-color: lime;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HOŞGELDİN!!!</h1>
+
+  <marquee behavior="alternate" direction="right" scrollamount="50">NEREYE BAKACAĞINI ŞAŞIRDIN MI?!</marquee>
+
+  <a href="#">BURAYA TIKLA!</a>
+
+  <audio autoplay loop>
+    <source src="https://www.soundjay.com/misc/sounds/bell-ringing-01.mp3" type="audio/mpeg">
+    Tarayıcınız sesi desteklemiyor :(
+  </audio>
+
+</body>
+</html>
